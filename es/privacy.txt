@@ -24,7 +24,7 @@ Neverhush no usa cookies. "Cerrar sesión" en los ajustes borra la sesión de tu
 biblioteca. Todo lo demás desaparece al borrar la carpeta.
 
 
-ESTA PÁGINA
+NEVERHUSH.COM
 
 La página y las descargas están alojadas en GitHub. Al abrirlas, GitHub recibe
 tu dirección IP, como cualquier página web. Neverhush no cuenta visitas ni
@@ -34,8 +34,9 @@ https://docs.github.com/site-policy/privacy-policies
 
 CONDICIONES
 
-- Neverhush es una versión de prueba gratuita para uso privado. Puede tener
-  errores y nadie promete que funcione siempre.
+- Neverhush es software libre bajo la GNU General Public License 3.0, véase
+  LICENSE.txt. Esta es una versión de prueba: puede contener errores y nadie
+  promete que funcione siempre.
 - Neverhush no es de Spotify, y Spotify ni lo revisa ni le da soporte. Spotify
   no ofrece ninguna garantía ni se hace responsable de él. Spotify puede
   invocar estas condiciones como tercero beneficiario.
@@ -44,4 +45,4 @@ CONDICIONES
 - Usa tus propias credenciales y no las compartas.
 
 Spotify es una marca de Spotify AB. Los componentes de terceros incluidos y
-sus licencias figuran en LICENSES.txt, dentro de la descarga.
+sus licencias figuran en LICENSES.txt, incluido con el programa.

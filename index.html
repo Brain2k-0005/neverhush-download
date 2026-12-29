@@ -74,6 +74,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: cent
 footer p { max-width: 44em; }
 .slint { line-height: 0; }
 /* The text waits during the intro, the buttons already work. */
+.top .first { margin-top: 18px; font-size: .95rem; }
+.first a { color: inherit; }
 .top h1, .top p, .downloads { transition: opacity .5s; }
 .intro h1, .intro p, .intro .downloads { opacity: 0; }
 .intro .pulse i { animation: none; height: 6px; }
@@ -90,10 +92,11 @@ footer p { max-width: 44em; }
     <h1>The music player that never stops.</h1>
     <p>Neverhush plays through your Spotify Premium account, stays light on your computer and uses Permaplay to keep the music going. Free, currently a test version.</p>
     <nav class="downloads" aria-label="Downloads">
-      <a class="button mine" data-os="win" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Windows.zip"><b>Windows</b><span>Windows 10 or 11</span></a>
-      <a class="button" data-os="mac" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Mac.zip"><b>Mac</b><span>Apple chip, macOS 13 or later</span></a>
-      <a class="button" data-os="linux" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Linux.tar.gz"><b>Linux</b><span>Ubuntu 24.04, Debian 13, Fedora 40 or later</span></a>
+      <a class="button mine" data-os="win" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Setup.exe"><b>Windows</b><span>Windows 10 or 11</span></a>
+      <a class="button" data-os="mac" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Mac.dmg"><b>Mac</b><span>Apple chip, macOS 13 or later</span></a>
+      <a class="button" data-os="linux" href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Linux.deb"><b>Linux</b><span>Ubuntu 24.04, Debian 13 or later</span></a>
     </nav>
+    <p class="first">Windows and Mac show a warning the first time, because the test version has no paid certificate. <a href="#warning">What to do then</a></p>
   </div>
   <div class="pulse" aria-hidden="true"></div>
 </header>
@@ -156,8 +159,9 @@ footer p { max-width: 44em; }
   <section>
     <div class="wrap">
       <h2>Good to know</h2>
-      <details><summary>Windows or Mac shows a warning on first launch</summary><p>The test version has no paid certificate, so Windows and macOS don't recognize it. On Windows: “More info”, then “Run anyway”. On a Mac: System Settings, “Privacy &amp; Security”, then “Open Anyway” next to Neverhush. Only do this if you got the file from this page.</p></details>
+      <details id="warning"><summary>Windows or Mac shows a warning on first launch</summary><p>The test version has no paid certificate, so Windows and macOS don't recognize it. On Windows: if the browser asks, keep the file. Open it, choose “More info”, then “Run anyway”. After that, the installer guides you. On a Mac: open the file and drag Neverhush to Applications. After the first launch, go to System Settings, “Privacy &amp; Security”, and choose “Open Anyway” next to Neverhush. Only do this if you got the file from this page.</p></details>
       <details><summary>Why not for Macs with an Intel chip?</summary><p>Spotify doesn't offer its Soloist player for them.</p></details>
+      <details><summary>Another Linux, such as Fedora or Arch?</summary><p>Take <a href="https://github.com/Brain2k-0005/neverhush-download/releases/latest/download/Neverhush-Linux.tar.gz">Neverhush-Linux.tar.gz</a>. Unpack it and start <code>install.sh</code>, and Neverhush is in your app menu. You need a recent system, such as Fedora 40 or later.</p></details>
       <details><summary>Does Neverhush work without internet?</summary><p>No. The music streams live from Spotify, so nothing plays offline. If the connection drops, Neverhush tells you at the top of the window.</p></details>
       <details><summary>What happens to my data?</summary><p>Neverhush has no server of its own and tracks nothing. It only talks to Spotify, everything else stays on your computer. The details are in <a href="privacy.txt">Privacy and terms</a>.</p></details>
       <details><summary>Something isn't working</summary><p>In the settings under “About Neverhush” you can copy a short report without personal data. Send it to the person who gave you the link.</p></details>
@@ -179,6 +183,9 @@ for (let i = 0; i < 90; i++) {
 }
 const p = navigator.userAgent, os = /Mac/.test(p) ? "mac" : /Linux|X11/.test(p) && !/Android/.test(p) ? "linux" : "win";
 for (const b of document.querySelectorAll(".button")) b.classList.toggle("mine", b.dataset.os === os);
+const unfold = () => { const d = document.getElementById(location.hash.slice(1)); if (d instanceof HTMLDetailsElement) d.open = true; };
+addEventListener("hashchange", unfold);
+unfold();
 
 // The intro: n and h meet, the headphones drop on and stretch while the name spells itself out. Same as in the app.
 const $ = id => document.getElementById(id), top_ = document.querySelector(".top"), word = document.querySelector(".wordmark");
