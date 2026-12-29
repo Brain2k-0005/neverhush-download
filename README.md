@@ -1,7 +1,7 @@
 # Neverhush
 
-Schlanker Musikplayer für dein Spotify-Premium-Konto, für Windows, Mac und Linux. Testversion.
+A lightweight music player for your Spotify Premium account, for Windows, Mac and Linux. Test version.
 
-**[Zur Seite mit Anleitung und Downloads](https://brain2k-0005.github.io/neverhush-download/)**
+**[Website with guide and downloads](https://neverhush.com/)** in English, Deutsch, Español and Français.
 
-Neverhush ist ein privates Projekt. Es gehört nicht zu Spotify und wird von Spotify nicht unterstützt.
+Neverhush is a private project. It is not affiliated with or endorsed by Spotify.

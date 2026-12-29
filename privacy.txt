@@ -1,0 +1,47 @@
+PRIVACY AND TERMS
+=================
+
+YOUR DATA
+
+Neverhush has no server of its own, no ads and no tracking. The developer
+receives nothing from you unless you send it yourself.
+
+It only connects to Spotify: for the music, your library, the search, covers
+and the Soloist player. Spotify's privacy policy applies to that:
+https://www.spotify.com/legal/privacy-policy/
+
+The folder ".neverhush" on your computer contains:
+- your settings and your app ID
+- your Soloist key and the player's login (managed by Soloist)
+- the login for your library. On Windows it is encrypted with your user
+  account, on Mac and Linux only your user account can read the file
+- cached covers and music data
+- the recap: which songs you listened to here and for how long. You can delete
+  it on the "Recap" page
+- after a crash, a short note about where it happened
+
+Neverhush doesn't use cookies. "Log out" in the settings deletes the login for
+your library. Everything else is gone when you delete the folder.
+
+
+THIS WEBSITE
+
+The website and the downloads are hosted by GitHub. When you open them, GitHub
+receives your IP address, as any website does. Neverhush itself doesn't count
+visitors and sets no cookies. GitHub's privacy policy:
+https://docs.github.com/site-policy/privacy-policies
+
+
+TERMS
+
+- Neverhush is a free test version for private use. It may contain errors, and
+  nobody promises that it will always work.
+- Neverhush is not made by Spotify, and Spotify neither reviews nor supports
+  it. Spotify makes no warranties for it and is not liable for it. Spotify is
+  a third-party beneficiary of these terms and may rely on them.
+- Spotify's terms of use apply to the music. Do not modify, take apart or copy
+  Spotify's service, Soloist or the music.
+- Use your own credentials and don't pass them on.
+
+Spotify is a trademark of Spotify AB. The third-party components included and
+their licenses are listed in LICENSES.txt in the download.

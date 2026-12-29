@@ -1,0 +1,47 @@
+PRIVACIDAD Y CONDICIONES
+========================
+
+TUS DATOS
+
+Neverhush no tiene servidor propio, ni publicidad, ni análisis de uso. El
+desarrollador no recibe nada de ti, salvo que se lo envíes tú.
+
+Solo se conecta a Spotify: para la música, tu biblioteca, la búsqueda, las
+portadas y el reproductor Soloist. Para ello se aplica la política de
+privacidad de Spotify: https://www.spotify.com/legal/privacy-policy/
+
+En tu ordenador, la carpeta ".neverhush" contiene:
+- tus ajustes y tu ID de app
+- tu clave de Soloist y la sesión del reproductor (las gestiona Soloist)
+- la sesión de tu biblioteca. En Windows está cifrada con tu cuenta de
+  usuario; en Mac y Linux solo tu cuenta de usuario puede leer el archivo
+- portadas y datos de música guardados temporalmente
+- el resumen: qué canciones has escuchado aquí y cuánto tiempo. Puedes
+  borrarlo en la página "Resumen"
+- después de un fallo, una breve nota sobre dónde ocurrió
+
+Neverhush no usa cookies. "Cerrar sesión" en los ajustes borra la sesión de tu
+biblioteca. Todo lo demás desaparece al borrar la carpeta.
+
+
+ESTA PÁGINA
+
+La página y las descargas están alojadas en GitHub. Al abrirlas, GitHub recibe
+tu dirección IP, como cualquier página web. Neverhush no cuenta visitas ni
+usa cookies. Política de privacidad de GitHub:
+https://docs.github.com/site-policy/privacy-policies
+
+
+CONDICIONES
+
+- Neverhush es una versión de prueba gratuita para uso privado. Puede tener
+  errores y nadie promete que funcione siempre.
+- Neverhush no es de Spotify, y Spotify ni lo revisa ni le da soporte. Spotify
+  no ofrece ninguna garantía ni se hace responsable de él. Spotify puede
+  invocar estas condiciones como tercero beneficiario.
+- Para la música se aplican los términos de uso de Spotify. No modifiques,
+  desmontes ni copies el servicio de Spotify, Soloist ni la música.
+- Usa tus propias credenciales y no las compartas.
+
+Spotify es una marca de Spotify AB. Los componentes de terceros incluidos y
+sus licencias figuran en LICENSES.txt, dentro de la descarga.

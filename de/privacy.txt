@@ -45,4 +45,4 @@ BEDINGUNGEN
 - Du benutzt deine eigenen Zugänge und gibst sie nicht weiter.
 
 Spotify ist eine Marke von Spotify AB. Die eingebauten Bausteine anderer Leute
-und ihre Lizenzen stehen in LIZENZEN.txt.
+und ihre Lizenzen stehen in LICENSES.txt im Download.

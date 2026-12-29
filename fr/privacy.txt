@@ -1,0 +1,50 @@
+CONFIDENTIALITÉ ET CONDITIONS
+=============================
+
+TES DONNÉES
+
+Neverhush n'a ni serveur, ni publicité, ni mesure d'audience. Le développeur
+ne reçoit rien de toi, sauf si tu le lui envoies toi-même.
+
+Il ne se connecte qu'à Spotify : pour la musique, ta bibliothèque, la
+recherche, les pochettes et le lecteur Soloist. La politique de
+confidentialité de Spotify s'y applique :
+https://www.spotify.com/legal/privacy-policy/
+
+Sur ton ordinateur, le dossier ".neverhush" contient :
+- tes réglages et ton ID d'app
+- ta clé Soloist et la connexion du lecteur (gérées par Soloist)
+- la connexion à ta bibliothèque. Sous Windows, elle est chiffrée avec ton
+  compte utilisateur ; sur Mac et Linux, seul ton compte utilisateur peut
+  lire le fichier
+- des pochettes et données musicales mises en cache
+- le récap : quels titres tu as écoutés ici et combien de temps. Tu peux le
+  supprimer sur la page "Récap"
+- après un plantage, une courte note indiquant où il s'est produit
+
+Neverhush n'utilise pas de cookies. "Se déconnecter" dans les réglages efface
+la connexion à ta bibliothèque. Tout le reste disparaît avec le dossier.
+
+
+CE SITE
+
+Le site et les téléchargements sont hébergés par GitHub. Quand tu les ouvres,
+GitHub reçoit ton adresse IP, comme n'importe quel site. Neverhush ne compte
+pas les visites et ne dépose aucun cookie. Politique de confidentialité de
+GitHub : https://docs.github.com/site-policy/privacy-policies
+
+
+CONDITIONS
+
+- Neverhush est une version de test gratuite pour un usage privé. Il peut
+  contenir des erreurs, et personne ne promet qu'il marchera toujours.
+- Neverhush ne vient pas de Spotify ; Spotify ne le vérifie pas et ne le
+  soutient pas. Spotify ne donne aucune garantie et n'en est pas responsable.
+  Spotify peut se prévaloir de ces conditions en tant que tiers bénéficiaire.
+- Les conditions d'utilisation de Spotify s'appliquent à la musique. Ne
+  modifie, ne démonte et ne copie ni le service de Spotify, ni Soloist, ni la
+  musique.
+- Utilise tes propres accès et ne les transmets à personne.
+
+Spotify est une marque de Spotify AB. Les composants tiers intégrés et leurs
+licences figurent dans LICENSES.txt, dans le téléchargement.
