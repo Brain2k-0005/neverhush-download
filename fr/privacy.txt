@@ -6,10 +6,15 @@ TES DONNÉES
 Neverhush n'a ni serveur, ni publicité, ni mesure d'audience. Le développeur
 ne reçoit rien de toi, sauf si tu le lui envoies toi-même.
 
-Il ne se connecte qu'à Spotify : pour la musique, ta bibliothèque, la
+Il se connecte à Spotify : pour la musique, ta bibliothèque, la
 recherche, les pochettes et le lecteur Soloist. La politique de
 confidentialité de Spotify s'y applique :
 https://www.spotify.com/legal/privacy-policy/
+
+Pour trouver les nouvelles versions, il interroge aussi GitHub plusieurs fois
+par jour, là où se trouvent les téléchargements. GitHub reçoit alors ton
+adresse IP, mais rien sur toi ni sur ta musique. Tu peux désactiver cela dans
+les réglages.
 
 Sur ton ordinateur, le dossier ".neverhush" contient :
 - tes réglages et ton ID d'app
@@ -17,13 +22,15 @@ Sur ton ordinateur, le dossier ".neverhush" contient :
 - la connexion à ta bibliothèque. Sous Windows, elle est chiffrée avec ton
   compte utilisateur ; sur Mac et Linux, seul ton compte utilisateur peut
   lire le fichier
-- des pochettes et données musicales mises en cache
+- des pochettes et données musicales mises en cache, et les listes de titres
+  de ta bibliothèque, pour que Neverhush interroge moins souvent Spotify
 - le récap : quels titres tu as écoutés ici et combien de temps. Tu peux le
   supprimer sur la page "Récap"
 - après un plantage, une courte note indiquant où il s'est produit
 
 Neverhush n'utilise pas de cookies. "Se déconnecter" dans les réglages efface
-la connexion à ta bibliothèque. Tout le reste disparaît avec le dossier.
+la connexion à ta bibliothèque et ses listes de titres. Tout le reste disparaît
+avec le dossier.
 
 
 NEVERHUSH.COM
