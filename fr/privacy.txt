@@ -20,17 +20,20 @@ Sur ton ordinateur, le dossier ".neverhush" contient :
 - tes réglages et ton ID d'app
 - ta clé Soloist et la connexion du lecteur (gérées par Soloist)
 - la connexion à ta bibliothèque. Sous Windows, elle est chiffrée avec ton
-  compte utilisateur ; sur Mac et Linux, seul ton compte utilisateur peut
-  lire le fichier
-- des pochettes et données musicales mises en cache, et les listes de titres
-  de ta bibliothèque, pour que Neverhush interroge moins souvent Spotify
+  compte utilisateur ; sur Mac et Linux, seul ton compte utilisateur peut lire
+  le fichier
+- des pochettes et données musicales mises en cache, et les listes de titres de
+  ta bibliothèque et les artistes que tu suis, pour que Neverhush interroge
+  moins souvent Spotify
+- ce que tu as choisi en dernier dans la recherche. "Effacer", sous le champ de
+  recherche, le supprime
 - le récap : quels titres tu as écoutés ici et combien de temps. Tu peux le
   supprimer sur la page "Récap"
 - après un plantage, une courte note indiquant où il s'est produit
 
 Neverhush n'utilise pas de cookies. "Se déconnecter" dans les réglages efface
-la connexion à ta bibliothèque et ses listes de titres. Tout le reste disparaît
-avec le dossier.
+la connexion à ta bibliothèque et ce qui en a été conservé. Tout le reste
+disparaît avec le dossier.
 
 
 NEVERHUSH.COM

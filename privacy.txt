@@ -19,15 +19,16 @@ The folder ".neverhush" on your computer contains:
 - your Soloist key and the player's login (managed by Soloist)
 - the login for your library. On Windows it is encrypted with your user
   account, on Mac and Linux only your user account can read the file
-- cached covers and music data, and the song lists of your library, so that
-  Neverhush has to ask Spotify less often
+- cached covers and music data, and the song lists and followed artists of your
+  library, so that Neverhush has to ask Spotify less often
+- what you picked from the search last. "Clear" below the search box deletes it
 - the recap: which songs you listened to here and for how long. You can delete
   it on the "Recap" page
 - after a crash, a short note about where it happened
 
 Neverhush doesn't use cookies. "Log out" in the settings deletes the login for
-your library and its song lists. Everything else is gone when you delete the
-folder.
+your library and what was kept from it. Everything else is gone when you
+delete the folder.
 
 
 NEVERHUSH.COM
@@ -44,8 +45,8 @@ TERMS
   LICENSE.txt. This is a test version: it may contain errors, and nobody
   promises that it will always work.
 - Neverhush is not made by Spotify, and Spotify neither reviews nor supports
-  it. Spotify makes no warranties for it and is not liable for it. Spotify is
-  a third-party beneficiary of these terms and may rely on them.
+  it. Spotify makes no warranties for it and is not liable for it. Spotify is a
+  third-party beneficiary of these terms and may rely on them.
 - Spotify's terms of use apply to the music. Do not modify, take apart or copy
   Spotify's service, Soloist or the music.
 - Use your own credentials and don't pass them on.

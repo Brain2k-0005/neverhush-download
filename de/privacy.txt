@@ -22,14 +22,17 @@ Auf deinem Rechner liegen im Ordner ".neverhush":
   Benutzerkonto verschlüsselt, auf Mac und Linux kann nur dein Benutzerkonto
   die Datei lesen
 - zwischengespeicherte Cover und Musikdaten, dazu die Songlisten deiner
-  Bibliothek, damit Neverhush seltener bei Spotify nachfragen muss
+  Bibliothek und die Künstler, denen du folgst, damit Neverhush seltener bei
+  Spotify nachfragen muss
+- was du zuletzt in der Suche ausgewählt hast. "Leeren" unter dem Suchfeld
+  löscht es
 - der Rückblick: welche Songs du hier wie lange gehört hast. Löschen kannst du
   ihn auf der Seite "Rückblick"
 - nach einem Absturz eine kurze Notiz, wo er passiert ist
 
 Cookies benutzt Neverhush nicht. "Abmelden" in den Einstellungen löscht die
-Anmeldung für deine Bibliothek und ihre Songlisten. Alles andere verschwindet
-mit dem Ordner.
+Anmeldung für deine Bibliothek und alles, was davon gespeichert wurde. Alles
+andere verschwindet mit dem Ordner.
 
 
 NEVERHUSH.COM
@@ -46,10 +49,10 @@ BEDINGUNGEN
   LICENSE.txt. Das hier ist eine Testversion: Sie kann Fehler haben, und
   niemand verspricht, dass sie immer funktioniert.
 - Neverhush ist nicht von Spotify und wird von Spotify weder geprüft noch
-  unterstützt. Spotify gibt dafür keine Zusagen und haftet nicht dafür.
-  Spotify darf sich als begünstigter Dritter auf diese Bedingungen berufen.
-- Für die Musik gelten die Nutzungsbedingungen von Spotify. Verändere,
-  zerlege oder kopiere weder Spotifys Dienst noch Soloist oder die Musik.
+  unterstützt. Spotify gibt dafür keine Zusagen und haftet nicht dafür. Spotify
+  darf sich als begünstigter Dritter auf diese Bedingungen berufen.
+- Für die Musik gelten die Nutzungsbedingungen von Spotify. Verändere, zerlege
+  oder kopiere weder Spotifys Dienst noch Soloist oder die Musik.
 - Du benutzt deine eigenen Zugänge und gibst sie nicht weiter.
 
 Spotify ist eine Marke von Spotify AB. Die eingebauten Bausteine anderer Leute

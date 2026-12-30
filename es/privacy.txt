@@ -17,16 +17,19 @@ sobre ti ni sobre tu música. Puedes desactivarlo en los ajustes.
 En tu ordenador, la carpeta ".neverhush" contiene:
 - tus ajustes y tu ID de app
 - tu clave de Soloist y la sesión del reproductor (las gestiona Soloist)
-- la sesión de tu biblioteca. En Windows está cifrada con tu cuenta de
-  usuario; en Mac y Linux solo tu cuenta de usuario puede leer el archivo
-- portadas y datos de música guardados temporalmente, y las listas de
-  canciones de tu biblioteca, para que Neverhush pregunte menos a Spotify
-- el resumen: qué canciones has escuchado aquí y cuánto tiempo. Puedes
-  borrarlo en la página "Resumen"
+- la sesión de tu biblioteca. En Windows está cifrada con tu cuenta de usuario;
+  en Mac y Linux solo tu cuenta de usuario puede leer el archivo
+- portadas y datos de música guardados temporalmente, y las listas de canciones
+  de tu biblioteca y los artistas que sigues, para que Neverhush pregunte menos
+  a Spotify
+- lo último que elegiste en la búsqueda. "Borrar", debajo del campo de
+  búsqueda, lo elimina
+- el resumen: qué canciones has escuchado aquí y cuánto tiempo. Puedes borrarlo
+  en la página "Resumen"
 - después de un fallo, una breve nota sobre dónde ocurrió
 
 Neverhush no usa cookies. "Cerrar sesión" en los ajustes borra la sesión de tu
-biblioteca y sus listas de canciones. Todo lo demás desaparece al borrar la
+biblioteca y lo que se guardó de ella. Todo lo demás desaparece al borrar la
 carpeta.
 
 
